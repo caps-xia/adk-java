@@ -1,0 +1,28 @@
+contrib/spring-ai/src/main/java/com/google/adk/models/springai/MessageConverter.java
+  h_557c0f9a241549 115-116,459-468
+  s_620007cf8a5df6::t_0d5e0e30c533bb 48
+contrib/spring-ai/src/test/java/com/google/adk/models/springai/MessageConverterTest.java
+  h_557c0f9a241549 93-98,100-101,103-110,112,115-120,123-127,129-130
+  s_620007cf8a5df6::t_b7fa834c89a0af 21-24,43,78-92,99,102,111,113-114,121-122,128
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4145f3b8109f6b50bdd46cbbf3c7f62e17964e46",
+  "prompts": {},
+  "humans": {
+    "h_557c0f9a241549": {
+      "author": "jixing.xia <caps_xia@163.com>"
+    }
+  },
+  "sessions": {
+    "s_620007cf8a5df6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf1a-c190-7c50-b528-35793e6d80fa",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "jixing.xia <caps_xia@163.com>"
+    }
+  }
+}
