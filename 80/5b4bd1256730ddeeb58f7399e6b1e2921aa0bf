@@ -1,0 +1,39 @@
+contrib/spring-ai/src/test/java/com/google/adk/models/springai/MessageConverterTest.java
+  s_620007cf8a5df6::t_b7fa834c89a0af 21-24,86,96,98-99,107,130
+  h_557c0f9a241549 82-85,87-93,95,97,100-106,109,111,113,120-121,128
+  s_bb31338cd4888c::t_b78e002d604510 47,94,108,110,112,114-119,122-127,129,131
+contrib/spring-ai/src/main/java/com/google/adk/models/springai/MessageConverter.java
+  s_620007cf8a5df6::t_0d5e0e30c533bb 48
+  h_557c0f9a241549 118-119,477-486
+contrib/spring-ai/pom.xml
+  h_557c0f9a241549 194-198
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "805b4bd1256730ddeeb58f7399e6b1e2921aa0bf",
+  "prompts": {},
+  "humans": {
+    "h_557c0f9a241549": {
+      "author": "jixing.xia <caps_xia@163.com>"
+    }
+  },
+  "sessions": {
+    "s_620007cf8a5df6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf1a-c190-7c50-b528-35793e6d80fa",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "jixing.xia <caps_xia@163.com>"
+    },
+    "s_bb31338cd4888c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2363c-0993-7590-a37b-5d5048b4910a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "jixing.xia <caps_xia@163.com>"
+    }
+  }
+}
